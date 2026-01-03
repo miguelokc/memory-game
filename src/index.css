@@ -1,0 +1,63 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin: 20px 0;
+}
+
+/* Scoreboard */
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+/* Card grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  grid-template-rows: repeat(2, auto);  
+  gap: 16px;                              
+  max-width: 900px;                        
+  margin: 0 auto;                         
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Card image */
+.card img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Card name */
+.card p {
+  margin-top: 8px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
